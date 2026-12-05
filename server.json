@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Senpi-ai/senpi",
   "title": "Senpi",
-  "description": "Senpi's Hyperliquid research: market pulse, signals, smart money, top traders and wallet analysis.",
-  "version": "0.5.1",
+  "description": "Senpi's Hyperliquid tools: signals, smart money, wallet analysis and HyperSim strategy simulations.",
+  "version": "0.7.0",
   "websiteUrl": "https://senpi.ai/connectors",
   "repository": {
     "url": "https://github.com/Senpi-ai/senpi-mcp",
