@@ -17,7 +17,7 @@ This page is the server's reference: setup, authentication, tool-by-tool inputs 
 | Authorize URL | `https://senpi-auth-service.prod.senpi.ai/oauth/authorize` |
 | Token URL | `https://senpi-auth-service.prod.senpi.ai/oauth/token` |
 | Revocation URL | `https://senpi-auth-service.prod.senpi.ai/oauth/revoke` |
-| Scopes | `agent:read` (every Read tool) · `simulations:write` (`create_simulations`, `resume_simulation`, `stop_simulations`) · `simulations:code` (`upload_strategy_package`, `validate_strategy_package`) · `offline_access` (refresh token) |
+| Scopes | `agent:read` (every Read tool) · `simulations:write` (`create_simulations`, `resume_simulation`, `stop_simulations`) · `simulations:code` (`upload_strategy_package`, `validate_strategy_package`, and `quote_simulations` or `create_simulations` called with a `package_id`, on top of their own scope) · `offline_access` (refresh token) |
 | Resource metadata | `https://mcp.senpi.ai/.well-known/oauth-protected-resource/mcp`. An unauthenticated request gets `401` with `WWW-Authenticate: Bearer resource_metadata="…", scope="agent:read simulations:write simulations:code"`. |
 | Revoking access | The user disconnects any connected app in one click at Senpi → Connectors; tokens stop working when revoked. |
 
